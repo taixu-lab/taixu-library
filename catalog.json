@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 23,
+  "revision": 24,
   "plugins": [
     {
       "pluginId": "legacy.tool-qemu-x86-64-compat",
@@ -249,7 +249,10 @@
             {
               "url": "https://github.com/taixu-lab/taixu-library/releases/download/agent2api-v3.6.1/agent2api-3.6.1.txplugin",
               "size": 25545782,
-              "sha256": "b046f4fcc767a018b40045b3b8bde0974da7040babd9a4c1b500442f7dac0671"
+              "sha256": "b046f4fcc767a018b40045b3b8bde0974da7040babd9a4c1b500442f7dac0671",
+              "mirrors": {
+                "GITEE": "https://gitee.com/wang_ke_bin/taixu-library/releases/download/agent2api-v3.6.1/agent2api-3.6.1.txplugin"
+              }
             }
           ]
         }
